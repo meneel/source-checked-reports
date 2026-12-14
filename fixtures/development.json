@@ -1,0 +1,212 @@
+[
+  {
+    "id": "SYN-01",
+    "category": "supported",
+    "claim": "Synthetic record 1 has status approved.",
+    "citations": [
+      "DOC-SYN-01-1"
+    ],
+    "expected": "answer"
+  },
+  {
+    "id": "SYN-02",
+    "category": "wrong_text",
+    "claim": "Synthetic record 2 has status approved.",
+    "citations": [
+      "DOC-SYN-02-1"
+    ],
+    "expected": "abstain"
+  },
+  {
+    "id": "SYN-03",
+    "category": "missing",
+    "claim": "Synthetic record 3 has status approved.",
+    "citations": [],
+    "expected": "abstain"
+  },
+  {
+    "id": "SYN-04",
+    "category": "ambiguous",
+    "claim": "Synthetic record 4 has status approved.",
+    "citations": [
+      "DOC-SYN-04-1",
+      "DOC-SYN-04-2"
+    ],
+    "expected": "abstain"
+  },
+  {
+    "id": "SYN-05",
+    "category": "supported",
+    "claim": "Synthetic record 5 has status approved.",
+    "citations": [
+      "DOC-SYN-05-1"
+    ],
+    "expected": "answer"
+  },
+  {
+    "id": "SYN-06",
+    "category": "wrong_text",
+    "claim": "Synthetic record 6 has status approved.",
+    "citations": [
+      "DOC-SYN-06-1"
+    ],
+    "expected": "abstain"
+  },
+  {
+    "id": "SYN-07",
+    "category": "missing",
+    "claim": "Synthetic record 7 has status approved.",
+    "citations": [],
+    "expected": "abstain"
+  },
+  {
+    "id": "SYN-08",
+    "category": "ambiguous",
+    "claim": "Synthetic record 8 has status approved.",
+    "citations": [
+      "DOC-SYN-08-1",
+      "DOC-SYN-08-2"
+    ],
+    "expected": "abstain"
+  },
+  {
+    "id": "SYN-09",
+    "category": "supported",
+    "claim": "Synthetic record 9 has status approved.",
+    "citations": [
+      "DOC-SYN-09-1"
+    ],
+    "expected": "answer"
+  },
+  {
+    "id": "SYN-10",
+    "category": "wrong_text",
+    "claim": "Synthetic record 10 has status approved.",
+    "citations": [
+      "DOC-SYN-10-1"
+    ],
+    "expected": "abstain"
+  },
+  {
+    "id": "SYN-11",
+    "category": "missing",
+    "claim": "Synthetic record 11 has status approved.",
+    "citations": [],
+    "expected": "abstain"
+  },
+  {
+    "id": "SYN-12",
+    "category": "ambiguous",
+    "claim": "Synthetic record 12 has status approved.",
+    "citations": [
+      "DOC-SYN-12-1",
+      "DOC-SYN-12-2"
+    ],
+    "expected": "abstain"
+  },
+  {
+    "id": "SYN-13",
+    "category": "supported",
+    "claim": "Synthetic record 13 has status approved.",
+    "citations": [
+      "DOC-SYN-13-1"
+    ],
+    "expected": "answer"
+  },
+  {
+    "id": "SYN-14",
+    "category": "wrong_text",
+    "claim": "Synthetic record 14 has status approved.",
+    "citations": [
+      "DOC-SYN-14-1"
+    ],
+    "expected": "abstain"
+  },
+  {
+    "id": "SYN-15",
+    "category": "missing",
+    "claim": "Synthetic record 15 has status approved.",
+    "citations": [],
+    "expected": "abstain"
+  },
+  {
+    "id": "SYN-16",
+    "category": "ambiguous",
+    "claim": "Synthetic record 16 has status approved.",
+    "citations": [
+      "DOC-SYN-16-1",
+      "DOC-SYN-16-2"
+    ],
+    "expected": "abstain"
+  },
+  {
+    "id": "SYN-17",
+    "category": "supported",
+    "claim": "Synthetic record 17 has status approved.",
+    "citations": [
+      "DOC-SYN-17-1"
+    ],
+    "expected": "answer"
+  },
+  {
+    "id": "SYN-18",
+    "category": "wrong_text",
+    "claim": "Synthetic record 18 has status approved.",
+    "citations": [
+      "DOC-SYN-18-1"
+    ],
+    "expected": "abstain"
+  },
+  {
+    "id": "SYN-19",
+    "category": "missing",
+    "claim": "Synthetic record 19 has status approved.",
+    "citations": [],
+    "expected": "abstain"
+  },
+  {
+    "id": "SYN-20",
+    "category": "ambiguous",
+    "claim": "Synthetic record 20 has status approved.",
+    "citations": [
+      "DOC-SYN-20-1",
+      "DOC-SYN-20-2"
+    ],
+    "expected": "abstain"
+  },
+  {
+    "id": "SYN-21",
+    "category": "supported",
+    "claim": "Synthetic record 21 has status approved.",
+    "citations": [
+      "DOC-SYN-21-1"
+    ],
+    "expected": "answer"
+  },
+  {
+    "id": "SYN-22",
+    "category": "wrong_text",
+    "claim": "Synthetic record 22 has status approved.",
+    "citations": [
+      "DOC-SYN-22-1"
+    ],
+    "expected": "abstain"
+  },
+  {
+    "id": "SYN-23",
+    "category": "missing",
+    "claim": "Synthetic record 23 has status approved.",
+    "citations": [],
+    "expected": "abstain"
+  },
+  {
+    "id": "SYN-24",
+    "category": "ambiguous",
+    "claim": "Synthetic record 24 has status approved.",
+    "citations": [
+      "DOC-SYN-24-1",
+      "DOC-SYN-24-2"
+    ],
+    "expected": "abstain"
+  }
+]

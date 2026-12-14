@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Source-checked reports | Two-minute demo</title>
+<style>
+:root{color-scheme:light dark;--paper:#fcfaf4;--ink:#1b2b29;--accent:#155b50;--panel:#e7efeb}
+@media(prefers-color-scheme:dark){:root{--paper:#142320;--ink:#edfbf4;--accent:#9ae1ce;--panel:#243a34}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui}main{max-width:740px;margin:auto;padding:clamp(24px,6vw,72px) 24px}.eyebrow{color:var(--accent);font-size:.78rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase}h1{font:clamp(2.1rem,8vw,4.5rem)/1 Georgia,serif;margin:0 0 1.4rem}h2{font-size:1.45rem;line-height:1.25}article{background:var(--panel);padding:clamp(16px,5vw,32px);min-height:250px;border-left:3px solid var(--accent)}article p{margin:.5rem 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.88rem;color:var(--accent)}nav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}button{font:inherit;background:transparent;color:var(--ink);border:1px solid var(--accent);border-radius:3px;padding:8px 13px;cursor:pointer}button:disabled{opacity:.48;cursor:default}button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}progress{width:100%;accent-color:var(--accent)}
+</style>
+<main>
+  <p class="eyebrow">Engineering proof · Synthetic and offline</p>
+  <h1>Source-checked reports</h1>
+  <article aria-live="polite"><p id="step" class="eyebrow">Step 1 of 6</p><h2 id="heading">A citation is not evidence until it checks out.</h2><p id="body">This experiment evaluates draft report lines before they are shown to a reader. It uses a separate corpus of fictional documents.</p><pre id="example">draft → resolve source → publish or abstain</pre></article>
+  <nav aria-label="Walkthrough controls"><button id="play" type="button">Start</button><button id="previous" type="button" disabled>Previous</button><button id="next" type="button">Next</button><button id="reset" type="button">Reset</button></nav>
+  <label for="progress"><span id="clock">0:00</span> / 2:00</label>
+  <progress id="progress" max="120" value="0"></progress>
+</main>
+<script>
+const slides = [
+  [0, 'A citation is not evidence until it checks out.', 'This experiment evaluates draft report lines before they are shown to a reader. It uses a separate corpus of fictional documents.', 'draft → resolve source → publish or abstain'],
+  [18, 'A plausible claim, backed by the wrong document.', 'The finding refers to box SYN-45. Its citation points to another box with the same printed count. The baseline accepts any citation.', 'Baseline: The box contains 8 units. [SYN-45-DECOY]\nChecked:  Abstain. This source is about a different box.'],
+  [40, 'Resolve the citation before allowing the line.', 'The checker looks up the document reference. It accepts just one citation with the right subject and exact excerpt. Ambiguous, missing and mismatched citations abstain. It cannot validate paraphrases.', 'subject matches · excerpt matches · one citation'],
+  [63, 'Compare the same 16 synthetic held-out claims.', 'The checker keeps all four supported claims and stops emitting the eight unsupported claims the baseline accepted. The fixture labels were known for this revision; this is not an independent model evaluation.', 'Correct among emitted: 4/12 → 4/4\nCorrect abstentions:   4/12 → 12/12\nSupported accepted:     4/4 → 4/4'],
+  [88, 'Replay once a source is available.', 'The first attempt has no citation. When a matching existing source is made available, replay the same draft with the new reference.', 'Initial: No citation → abstain\nReplay: [DOC-SYN-27-1] → publish'],
+  [105, 'What runs locally and in CI?', 'The GitHub workflow runs the four regression tests, evaluation and replay when hosted. On one Mac run the checked path took 2.46 μs p95 for a batch of 16 in memory, excluding I/O. No model is called.', 'Provider cost: $0/run offline\nRun tests: python3 -m unittest -v'],
+];
+const el = id => document.getElementById(id);
+let elapsed = 0, started = 0, frame = 0, active = -1;
+function render() {
+  const index = slides.findLastIndex(slide => slide[0] <= elapsed);
+  if (active !== index) {
+    active = index;
+    const [, heading, body, example] = slides[index];
+    el('step').textContent = 'Step ' + (index + 1) + ' of ' + slides.length;
+    el('heading').textContent = heading;
+    el('body').textContent = body;
+    el('example').textContent = example;
+  }
+  el('clock').textContent = Math.floor(elapsed / 60) + ':' + String(Math.floor(elapsed % 60)).padStart(2, '0');
+  el('progress').value = elapsed;
+  el('previous').disabled = index === 0;
+  el('next').disabled = index === slides.length - 1;
+  el('play').textContent = frame ? 'Pause' : elapsed === 0 ? 'Start' : elapsed === 120 ? 'Play again' : 'Resume';
+}
+function tick(now) {
+  elapsed = Math.min(120, (now - started) / 1000);
+  frame = elapsed >= 120 ? 0 : requestAnimationFrame(tick);
+  render();
+}
+function stop() {
+  cancelAnimationFrame(frame);
+  frame = 0;
+}
+function jump(seconds) {
+  elapsed = seconds;
+  if (frame) started = performance.now() - elapsed * 1000;
+  render();
+}
+el('play').onclick = () => {
+  if (frame) stop();
+  else {
+    if (elapsed === 120) elapsed = 0;
+    started = performance.now() - elapsed * 1000;
+    frame = requestAnimationFrame(tick);
+  }
+  render();
+};
+el('previous').onclick = () => jump(slides[active - 1][0]);
+el('next').onclick = () => jump(slides[active + 1][0]);
+el('reset').onclick = () => { stop(); jump(0); };
+render();
+</script>
+</html>

@@ -1,0 +1,238 @@
+{
+  "SYN-45-DECOY": {
+    "subject": "SYN-45-OTHER",
+    "excerpt": "The box contains 8 units."
+  },
+  "DOC-SYN-01-1": {
+    "subject": "SYN-01",
+    "excerpt": "Synthetic record 1 has status approved."
+  },
+  "DOC-SYN-02-1": {
+    "subject": "SYN-02",
+    "excerpt": "Synthetic record 2 has status pending."
+  },
+  "DOC-SYN-03-1": {
+    "subject": "SYN-03",
+    "excerpt": "Synthetic record 3 has status approved."
+  },
+  "DOC-SYN-04-1": {
+    "subject": "SYN-04",
+    "excerpt": "Synthetic record 4 has status approved."
+  },
+  "DOC-SYN-04-2": {
+    "subject": "SYN-04",
+    "excerpt": "Synthetic record 4 has status pending."
+  },
+  "DOC-SYN-05-1": {
+    "subject": "SYN-05",
+    "excerpt": "Synthetic record 5 has status approved."
+  },
+  "DOC-SYN-06-1": {
+    "subject": "SYN-06",
+    "excerpt": "Synthetic record 6 has status pending."
+  },
+  "DOC-SYN-07-1": {
+    "subject": "SYN-07",
+    "excerpt": "Synthetic record 7 has status approved."
+  },
+  "DOC-SYN-08-1": {
+    "subject": "SYN-08",
+    "excerpt": "Synthetic record 8 has status approved."
+  },
+  "DOC-SYN-08-2": {
+    "subject": "SYN-08",
+    "excerpt": "Synthetic record 8 has status pending."
+  },
+  "DOC-SYN-09-1": {
+    "subject": "SYN-09",
+    "excerpt": "Synthetic record 9 has status approved."
+  },
+  "DOC-SYN-10-1": {
+    "subject": "SYN-10",
+    "excerpt": "Synthetic record 10 has status pending."
+  },
+  "DOC-SYN-11-1": {
+    "subject": "SYN-11",
+    "excerpt": "Synthetic record 11 has status approved."
+  },
+  "DOC-SYN-12-1": {
+    "subject": "SYN-12",
+    "excerpt": "Synthetic record 12 has status approved."
+  },
+  "DOC-SYN-12-2": {
+    "subject": "SYN-12",
+    "excerpt": "Synthetic record 12 has status pending."
+  },
+  "DOC-SYN-13-1": {
+    "subject": "SYN-13",
+    "excerpt": "Synthetic record 13 has status approved."
+  },
+  "DOC-SYN-14-1": {
+    "subject": "SYN-14",
+    "excerpt": "Synthetic record 14 has status pending."
+  },
+  "DOC-SYN-15-1": {
+    "subject": "SYN-15",
+    "excerpt": "Synthetic record 15 has status approved."
+  },
+  "DOC-SYN-16-1": {
+    "subject": "SYN-16",
+    "excerpt": "Synthetic record 16 has status approved."
+  },
+  "DOC-SYN-16-2": {
+    "subject": "SYN-16",
+    "excerpt": "Synthetic record 16 has status pending."
+  },
+  "DOC-SYN-17-1": {
+    "subject": "SYN-17",
+    "excerpt": "Synthetic record 17 has status approved."
+  },
+  "DOC-SYN-18-1": {
+    "subject": "SYN-18",
+    "excerpt": "Synthetic record 18 has status pending."
+  },
+  "DOC-SYN-19-1": {
+    "subject": "SYN-19",
+    "excerpt": "Synthetic record 19 has status approved."
+  },
+  "DOC-SYN-20-1": {
+    "subject": "SYN-20",
+    "excerpt": "Synthetic record 20 has status approved."
+  },
+  "DOC-SYN-20-2": {
+    "subject": "SYN-20",
+    "excerpt": "Synthetic record 20 has status pending."
+  },
+  "DOC-SYN-21-1": {
+    "subject": "SYN-21",
+    "excerpt": "Synthetic record 21 has status approved."
+  },
+  "DOC-SYN-22-1": {
+    "subject": "SYN-22",
+    "excerpt": "Synthetic record 22 has status pending."
+  },
+  "DOC-SYN-23-1": {
+    "subject": "SYN-23",
+    "excerpt": "Synthetic record 23 has status approved."
+  },
+  "DOC-SYN-24-1": {
+    "subject": "SYN-24",
+    "excerpt": "Synthetic record 24 has status approved."
+  },
+  "DOC-SYN-24-2": {
+    "subject": "SYN-24",
+    "excerpt": "Synthetic record 24 has status pending."
+  },
+  "DOC-SYN-25-1": {
+    "subject": "SYN-25",
+    "excerpt": "Synthetic record 25 has status approved."
+  },
+  "DOC-SYN-26-1": {
+    "subject": "SYN-26",
+    "excerpt": "Synthetic record 26 has status pending."
+  },
+  "DOC-SYN-27-1": {
+    "subject": "SYN-27",
+    "excerpt": "Synthetic record 27 has status approved."
+  },
+  "DOC-SYN-28-1": {
+    "subject": "SYN-28",
+    "excerpt": "Synthetic record 28 has status approved."
+  },
+  "DOC-SYN-28-2": {
+    "subject": "SYN-28",
+    "excerpt": "Synthetic record 28 has status pending."
+  },
+  "DOC-SYN-29-1": {
+    "subject": "SYN-29",
+    "excerpt": "Synthetic record 29 has status approved."
+  },
+  "DOC-SYN-30-1": {
+    "subject": "SYN-30",
+    "excerpt": "Synthetic record 30 has status pending."
+  },
+  "DOC-SYN-31-1": {
+    "subject": "SYN-31",
+    "excerpt": "Synthetic record 31 has status approved."
+  },
+  "DOC-SYN-32-1": {
+    "subject": "SYN-32",
+    "excerpt": "Synthetic record 32 has status approved."
+  },
+  "DOC-SYN-32-2": {
+    "subject": "SYN-32",
+    "excerpt": "Synthetic record 32 has status pending."
+  },
+  "DOC-SYN-33-1": {
+    "subject": "SYN-33",
+    "excerpt": "Synthetic record 33 has status approved."
+  },
+  "DOC-SYN-34-1": {
+    "subject": "SYN-34",
+    "excerpt": "Synthetic record 34 has status pending."
+  },
+  "DOC-SYN-35-1": {
+    "subject": "SYN-35",
+    "excerpt": "Synthetic record 35 has status approved."
+  },
+  "DOC-SYN-36-1": {
+    "subject": "SYN-36",
+    "excerpt": "Synthetic record 36 has status approved."
+  },
+  "DOC-SYN-36-2": {
+    "subject": "SYN-36",
+    "excerpt": "Synthetic record 36 has status pending."
+  },
+  "DOC-SYN-37-1": {
+    "subject": "SYN-37",
+    "excerpt": "Synthetic record 37 has status approved."
+  },
+  "DOC-SYN-38-1": {
+    "subject": "SYN-38",
+    "excerpt": "Synthetic record 38 has status pending."
+  },
+  "DOC-SYN-39-1": {
+    "subject": "SYN-39",
+    "excerpt": "Synthetic record 39 has status approved."
+  },
+  "DOC-SYN-40-1": {
+    "subject": "SYN-40",
+    "excerpt": "Synthetic record 40 has status approved."
+  },
+  "DOC-SYN-40-2": {
+    "subject": "SYN-40",
+    "excerpt": "Synthetic record 40 has status pending."
+  },
+  "DOC-SYN-41-1": {
+    "subject": "SYN-41",
+    "excerpt": "Ledger: invoice 17 is paid."
+  },
+  "DOC-SYN-42-1": {
+    "subject": "SYN-42",
+    "excerpt": "Alert / region west / level amber"
+  },
+  "DOC-SYN-43-1": {
+    "subject": "SYN-43",
+    "excerpt": "Order A-09\nState: shipped"
+  },
+  "DOC-SYN-44-1": {
+    "subject": "SYN-44",
+    "excerpt": "Event date: 2030-02-03"
+  },
+  "DOC-SYN-45-1": {
+    "subject": "SYN-45",
+    "excerpt": "The box contains 3 units."
+  },
+  "DOC-SYN-46-1": {
+    "subject": "SYN-46",
+    "excerpt": "Access: enabled"
+  },
+  "DOC-SYN-47-1": {
+    "subject": "SYN-47",
+    "excerpt": "Review status: pending"
+  },
+  "DOC-SYN-48-1": {
+    "subject": "SYN-48",
+    "excerpt": "Temp 22°C"
+  }
+}

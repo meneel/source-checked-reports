@@ -1,0 +1,70 @@
+[
+  {
+    "id": "SYN-41",
+    "category": "supported",
+    "claim": "Ledger: invoice 17 is paid.",
+    "citations": [
+      "DOC-SYN-41-1"
+    ],
+    "expected": "answer"
+  },
+  {
+    "id": "SYN-42",
+    "category": "supported",
+    "claim": "Alert / region west / level amber",
+    "citations": [
+      "DOC-SYN-42-1"
+    ],
+    "expected": "answer"
+  },
+  {
+    "id": "SYN-43",
+    "category": "supported",
+    "claim": "Order A-09\nState: shipped",
+    "citations": [
+      "DOC-SYN-43-1"
+    ],
+    "expected": "answer"
+  },
+  {
+    "id": "SYN-44",
+    "category": "supported",
+    "claim": "Event date: 2030-02-03",
+    "citations": [
+      "DOC-SYN-44-1"
+    ],
+    "expected": "answer"
+  },
+  {
+    "id": "SYN-45",
+    "category": "wrong_subject",
+    "claim": "The box contains 8 units.",
+    "citations": [
+      "SYN-45-DECOY"
+    ],
+    "expected": "abstain"
+  },
+  {
+    "id": "SYN-46",
+    "category": "wrong_text",
+    "claim": "Access: disabled",
+    "citations": [
+      "DOC-SYN-46-1"
+    ],
+    "expected": "abstain"
+  },
+  {
+    "id": "SYN-47",
+    "category": "missing",
+    "claim": "Review status: pending",
+    "citations": [],
+    "expected": "abstain"
+  },
+  {
+    "id": "SYN-48",
+    "category": "missing",
+    "claim": "Temp 22°C",
+    "citations": [],
+    "expected": "abstain"
+  }
+]
